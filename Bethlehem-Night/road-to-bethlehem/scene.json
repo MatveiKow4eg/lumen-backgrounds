@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "id": "road-to-bethlehem",
+  "name": "The Road to Bethlehem",
+  "cat": "nature",
+  "collections": [
+    "xmas"
+  ],
+  "loop": 30,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "art": "art.webp",
+    "landmask": "landmask.webp"
+  },
+  "params": [
+    {
+      "key": "clouds",
+      "name": "Sky drift (no distortion)",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.55
+    },
+    {
+      "key": "star_glow",
+      "name": "Star glow",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0
+    },
+    {
+      "key": "star_pulse",
+      "name": "Star pulse",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0
+    },
+    {
+      "key": "horizon_light",
+      "name": "Horizon light",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "sky_light",
+      "name": "Sky brightness",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "land_light",
+      "name": "Land brightness",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1
+    }
+  ],
+  "colors": [
+    {
+      "key": "sky",
+      "name": "Sky colour",
+      "default": "#315570",
+      "role": "bg"
+    },
+    {
+      "key": "land",
+      "name": "Landscape colour",
+      "default": "#4c6275",
+      "role": "c1"
+    },
+    {
+      "key": "horizon",
+      "name": "Horizon colour",
+      "default": "#f4ce98",
+      "role": "c2"
+    },
+    {
+      "key": "starlight",
+      "name": "Star colour",
+      "default": "#ffe5ad"
+    }
+  ]
+}

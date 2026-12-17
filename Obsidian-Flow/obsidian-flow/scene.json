@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "obsidian-flow",
+  "name": "Obsidian Flow",
+  "cat": "abstract",
+  "collections": [],
+  "loop": 30,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "art": "art.webp"
+  },
+  "params": [
+    {
+      "key": "drift",
+      "name": "Liquid drift",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.56
+    },
+    {
+      "key": "sweep",
+      "name": "Moving reflection",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1.05
+    },
+    {
+      "key": "glow",
+      "name": "Silver vein glow",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.65
+    },
+    {
+      "key": "pulse",
+      "name": "Light pulse",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.45
+    },
+    {
+      "key": "particles",
+      "name": "Floating particles",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.4
+    },
+    {
+      "key": "contrast",
+      "name": "Contrast",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.01,
+      "default": 1
+    }
+  ],
+  "colors": [
+    {
+      "key": "shadow",
+      "name": "Deep shadow",
+      "default": "#0a1119",
+      "role": "bg"
+    },
+    {
+      "key": "pigment",
+      "name": "Liquid pigment",
+      "default": "#27475b",
+      "role": "c1"
+    },
+    {
+      "key": "silver",
+      "name": "Metallic veins",
+      "default": "#c5d5db",
+      "role": "c2"
+    },
+    {
+      "key": "reflection",
+      "name": "Reflection colour",
+      "default": "#cfe3ed"
+    }
+  ]
+}

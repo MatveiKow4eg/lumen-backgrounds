@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "christmas-still-small-light",
+  "name": "Still Small Light",
+  "cat": "symbol",
+  "collections": [
+    "xmas"
+  ],
+  "loop": 30,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "sky": "sky.webp",
+    "family": "family.webp"
+  },
+  "params": [
+    {
+      "key": "layout",
+      "name": "Layout",
+      "type": "select",
+      "options": [
+        [
+          0,
+          "Painted sky"
+        ],
+        [
+          1,
+          "Bethlehem star"
+        ],
+        [
+          2,
+          "Nativity centered"
+        ],
+        [
+          3,
+          "Nativity left"
+        ],
+        [
+          4,
+          "Nativity right"
+        ]
+      ],
+      "default": 4
+    },
+    {
+      "key": "clouds",
+      "name": "Paint contrast",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.95
+    },
+    {
+      "key": "drift",
+      "name": "Brush movement",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.72
+    },
+    {
+      "key": "glow",
+      "name": "Star and holy light",
+      "min": 0,
+      "max": 1.5,
+      "step": 0.01,
+      "default": 1
+    }
+  ],
+  "colors": [
+    {
+      "key": "sky",
+      "name": "Dark paint colour",
+      "default": "#343a3b",
+      "role": "bg"
+    },
+    {
+      "key": "cloud",
+      "name": "Light paint colour",
+      "default": "#e0ceb0",
+      "role": "c1"
+    },
+    {
+      "key": "light",
+      "name": "Glow colour",
+      "default": "#ffe3ad",
+      "role": "c2"
+    }
+  ]
+}
