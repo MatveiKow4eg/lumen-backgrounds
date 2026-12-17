@@ -2,7 +2,7 @@ name: Backgrounds catalog
 
 # Upload or change a background pack (a folder) here: Add file → Upload files → drop the folder → Commit changes.
 # This workflow checks every pack and rebuilds index.json. Installed Lumen apps download new packs by themselves
-# (at start and every 30 minutes) and show "Доступны новые фоны". No new app version is needed.
+# (at start and every 30 minutes) and show the "New backgrounds" window. No new app version is needed.
 on:
   push:
     branches: [main]

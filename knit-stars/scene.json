@@ -2,35 +2,149 @@
   "format": 1,
   "id": "christmas-knit-stars",
   "name": "Knit Stars",
-  "ru": "Вязаные звёзды",
   "cat": "abstract",
-  "collections": ["xmas"],
+  "collections": [
+    "xmas"
+  ],
   "loop": 20,
   "shader": "scene.frag",
   "preview": "preview.jpg",
   "textures": {
-    "index": {"file": "index.png", "wrap": "repeat"},
-    "relief": {"file": "relief.jpg", "wrap": "repeat"},
-    "fuzz": {"file": "fuzz.jpg", "wrap": "repeat"}
+    "index": {
+      "file": "index.png",
+      "wrap": "repeat"
+    },
+    "relief": {
+      "file": "relief.jpg",
+      "wrap": "repeat"
+    },
+    "fuzz": {
+      "file": "fuzz.jpg",
+      "wrap": "repeat"
+    }
   },
   "params": [
-    {"key": "wave", "ru": "Высота волны", "min": 0, "max": 2, "step": 0.01, "default": 1},
-    {"key": "waveLength", "ru": "Длина волны", "min": 0.5, "max": 2, "step": 0.01, "default": 1},
-    {"key": "waveLight", "ru": "Тени на складках", "min": 0, "max": 2, "step": 0.01, "default": 1},
-    {"key": "drift", "ru": "Движение узора", "min": 0, "max": 3, "step": 1, "default": 0},
-    {"key": "stitch", "ru": "Размер петель", "min": 0.8, "max": 1.8, "step": 0.01, "default": 1.05},
-    {"key": "relief", "ru": "Объём петель", "min": 0, "max": 2, "step": 0.01, "default": 1},
-    {"key": "sheen", "ru": "Ворсистый отлив", "min": 0, "max": 2, "step": 0.01, "default": 1},
-    {"key": "fuzz", "ru": "Ворс шерсти", "min": 0, "max": 2, "step": 0.01, "default": 1},
-    {"key": "focus", "ru": "Размытие краёв (макро)", "min": 0, "max": 2, "step": 0.01, "default": 0.6},
-    {"key": "light", "ru": "Освещение", "min": 0, "max": 1.6, "step": 0.01, "default": 1},
-    {"key": "centerDim", "ru": "Затемнение центра", "min": 0, "max": 1, "step": 0.01, "default": 0.15},
-    {"key": "vignette", "ru": "Виньетка", "min": 0, "max": 1.2, "step": 0.01, "default": 0.7}
+    {
+      "key": "wave",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Wave height"
+    },
+    {
+      "key": "waveLength",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Wave length"
+    },
+    {
+      "key": "waveLight",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Fold shadows"
+    },
+    {
+      "key": "drift",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 0,
+      "name": "Pattern drift"
+    },
+    {
+      "key": "stitch",
+      "min": 0.8,
+      "max": 1.8,
+      "step": 0.01,
+      "default": 1.05,
+      "name": "Stitch size"
+    },
+    {
+      "key": "relief",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Stitch depth"
+    },
+    {
+      "key": "sheen",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Wool sheen"
+    },
+    {
+      "key": "fuzz",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1,
+      "name": "Wool fuzz"
+    },
+    {
+      "key": "focus",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.6,
+      "name": "Macro blur"
+    },
+    {
+      "key": "light",
+      "min": 0,
+      "max": 1.6,
+      "step": 0.01,
+      "default": 1,
+      "name": "Light"
+    },
+    {
+      "key": "centerDim",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.15,
+      "name": "Center dimming"
+    },
+    {
+      "key": "vignette",
+      "min": 0,
+      "max": 1.2,
+      "step": 0.01,
+      "default": 0.7,
+      "name": "Vignette"
+    }
   ],
   "colors": [
-    {"key": "baseColor", "ru": "Основная шерсть", "default": "#14214f", "role": "bg"},
-    {"key": "starColor", "ru": "Звёзды", "default": "#d9a12c", "role": "c1"},
-    {"key": "accentColor", "ru": "Бордюры", "default": "#c8682a", "role": "c2"},
-    {"key": "dotColor", "ru": "Точки и линии", "default": "#e9dfc6", "fixed": true}
+    {
+      "key": "baseColor",
+      "default": "#14214f",
+      "role": "bg",
+      "name": "Wool"
+    },
+    {
+      "key": "starColor",
+      "default": "#d9a12c",
+      "role": "c1",
+      "name": "Stars"
+    },
+    {
+      "key": "accentColor",
+      "default": "#c8682a",
+      "role": "c2",
+      "name": "Borders"
+    },
+    {
+      "key": "dotColor",
+      "default": "#e9dfc6",
+      "fixed": true,
+      "name": "Dots"
+    }
   ]
 }

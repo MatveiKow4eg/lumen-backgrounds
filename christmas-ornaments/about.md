@@ -1,7 +1,7 @@
-# Рождество · Ёлочные игрушки
-Категория: Рождество
-Дата: 2026-12-17
+# Christmas Ornaments
+Category: Christmas
+Date: 2026-12-17
 
-Новый рождественский фон «Ёлочные игрушки»: классический узор аргайл из ёлочных игрушек с золотыми звёздочками. Узор медленно «дышит» и переливается.
+A new Christmas background, "Christmas Ornaments": a classic argyle pattern of tree ornaments with little gold stars. The pattern slowly breathes and shimmers.
 
-В настройках можно выбрать вариант — с табличкой посередине, с лентой, с узором по бокам, плывущие вверх, крупные игрушки или просто узор — и любой цвет.
+Pick a layout in the settings — a badge in the middle, a banner, side borders, ornaments floating up, large ornaments or just the pattern — and any colour you like.

@@ -3,10 +3,10 @@
   "drops": [
     {
       "id": "christmas-ornaments",
-      "title": "Рождество · Ёлочные игрушки",
-      "category": "Рождество",
+      "title": "Christmas Ornaments",
+      "category": "Christmas",
       "date": "2026-12-17",
-      "text": "Новый рождественский фон «Ёлочные игрушки»: классический узор аргайл из ёлочных игрушек с золотыми звёздочками. Узор медленно «дышит» и переливается.\n\nВ настройках можно выбрать вариант — с табличкой посередине, с лентой, с узором по бокам, плывущие вверх, крупные игрушки или просто узор — и любой цвет.",
+      "text": "A new Christmas background, \"Christmas Ornaments\": a classic argyle pattern of tree ornaments with little gold stars. The pattern slowly breathes and shimmers.\n\nPick a layout in the settings — a badge in the middle, a banner, side borders, ornaments floating up, large ornaments or just the pattern — and any colour you like.",
       "backgrounds": [
         "christmas-ornaments"
       ]
@@ -17,12 +17,12 @@
       "type": "pack",
       "dir": "ornaments",
       "id": "christmas-ornaments",
-      "name": "Ёлочные игрушки",
+      "name": "Christmas Ornaments",
       "files": [
         {
           "name": "scene.json",
-          "size": 1370,
-          "sha256": "624b2032540a96feab004fb1ddaf0a3b3b66b4bbd6df3fbf09b03803dd010e11"
+          "size": 1257,
+          "sha256": "f857f1588aed19e7358191a10fe355db4d0f428833584805367bbf29521f6e07"
         },
         {
           "name": "scene.frag",
@@ -31,8 +31,8 @@
         },
         {
           "name": "preview.jpg",
-          "size": 38088,
-          "sha256": "06775a0a5b393349c27c9a53b792183199914d874b45d9b4b50b073ec5353601"
+          "size": 38286,
+          "sha256": "fc3cb2179555c1c854ba9be67af94a513f39336114f3438835a64cf85cc44333"
         }
       ],
       "drop": "christmas-ornaments",
@@ -42,12 +42,12 @@
       "type": "pack",
       "dir": "knit-stars",
       "id": "christmas-knit-stars",
-      "name": "Вязаные звёзды",
+      "name": "Knit Stars",
       "files": [
         {
           "name": "scene.json",
-          "size": 2115,
-          "sha256": "81ae267ed51ea0d965cf9d85a7dadd4c98a0bf203539c88738f1dc77ca97410b"
+          "size": 2554,
+          "sha256": "355770547d7b500a61b8cda019eae5d556425765eb2037ed808f7395ffd18307"
         },
         {
           "name": "scene.frag",
@@ -80,12 +80,12 @@
       "type": "pack",
       "dir": "magi",
       "id": "christmas-magi",
-      "name": "Волхвы",
+      "name": "The Magi",
       "files": [
         {
           "name": "scene.json",
-          "size": 2181,
-          "sha256": "e20f2f924eb72b9bf8eb7a7224cd923d8fd53f841fadaafdff7ed4b8475b00b5"
+          "size": 2569,
+          "sha256": "005ad63c88bb46075514cc041357d785d84009e51175343da5fb8b92bc9377b6"
         },
         {
           "name": "scene.frag",
