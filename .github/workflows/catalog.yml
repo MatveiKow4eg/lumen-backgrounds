@@ -1,0 +1,38 @@
+name: Backgrounds catalog
+
+# Upload or change a background pack (a folder) here: Add file → Upload files → drop the folder → Commit changes.
+# This workflow checks every pack and rebuilds index.json. Installed Lumen apps download new packs by themselves
+# (at start and every 30 minutes) and show "Доступны новые фоны". No new app version is needed.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'index.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Build index.json
+        run: node .github/scripts/bg-index.js
+      - name: Commit index.json
+        run: |
+          if git diff --quiet -- index.json && git ls-files --error-unmatch index.json >/dev/null 2>&1; then echo "index.json unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "Catalog: update index.json"
+          git pull --rebase origin main
+          git push

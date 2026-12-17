@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "christmas-knit-stars",
+  "name": "Knit Stars",
+  "ru": "Вязаные звёзды",
+  "cat": "abstract",
+  "collections": ["xmas"],
+  "loop": 20,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "index": {"file": "index.png", "wrap": "repeat"},
+    "relief": {"file": "relief.jpg", "wrap": "repeat"},
+    "fuzz": {"file": "fuzz.jpg", "wrap": "repeat"}
+  },
+  "params": [
+    {"key": "wave", "ru": "Высота волны", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "waveLength", "ru": "Длина волны", "min": 0.5, "max": 2, "step": 0.01, "default": 1},
+    {"key": "waveLight", "ru": "Тени на складках", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "drift", "ru": "Движение узора", "min": 0, "max": 3, "step": 1, "default": 0},
+    {"key": "stitch", "ru": "Размер петель", "min": 0.8, "max": 1.8, "step": 0.01, "default": 1.05},
+    {"key": "relief", "ru": "Объём петель", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "sheen", "ru": "Ворсистый отлив", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "fuzz", "ru": "Ворс шерсти", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "focus", "ru": "Размытие краёв (макро)", "min": 0, "max": 2, "step": 0.01, "default": 0.6},
+    {"key": "light", "ru": "Освещение", "min": 0, "max": 1.6, "step": 0.01, "default": 1},
+    {"key": "centerDim", "ru": "Затемнение центра", "min": 0, "max": 1, "step": 0.01, "default": 0.15},
+    {"key": "vignette", "ru": "Виньетка", "min": 0, "max": 1.2, "step": 0.01, "default": 0.7}
+  ],
+  "colors": [
+    {"key": "baseColor", "ru": "Основная шерсть", "default": "#14214f", "role": "bg"},
+    {"key": "starColor", "ru": "Звёзды", "default": "#d9a12c", "role": "c1"},
+    {"key": "accentColor", "ru": "Бордюры", "default": "#c8682a", "role": "c2"},
+    {"key": "dotColor", "ru": "Точки и линии", "default": "#e9dfc6", "fixed": true}
+  ]
+}

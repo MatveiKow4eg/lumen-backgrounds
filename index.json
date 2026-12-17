@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "backgrounds": [
+    {
+      "type": "pack",
+      "dir": "knit-stars",
+      "id": "christmas-knit-stars",
+      "name": "Вязаные звёзды",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2115,
+          "sha256": "81ae267ed51ea0d965cf9d85a7dadd4c98a0bf203539c88738f1dc77ca97410b"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2626,
+          "sha256": "d0caf93f1a9ab94bc5f0d2bcd4d91cfebdfa7d95f37c2615edf533c55e85ae24"
+        },
+        {
+          "name": "index.png",
+          "size": 290319,
+          "sha256": "884f8d82a2f846fb795e71c6d3a8f2a4fde97e584211a5bde30439b6f61f1187"
+        },
+        {
+          "name": "relief.jpg",
+          "size": 1011163,
+          "sha256": "202a56ddf95aec50e12c6606ed9f6c9a87f767bda662a4637389822f94c8f03b"
+        },
+        {
+          "name": "fuzz.jpg",
+          "size": 172475,
+          "sha256": "63897b13661a00d7d0d582430e063e43007aaf09b01b597f59d02befd52ebf4c"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 96711,
+          "sha256": "9c66b209bfa5c48db313f3605e53d22de4a8ba0dbccbc51578359024a2c1702c"
+        }
+      ]
+    },
+    {
+      "type": "pack",
+      "dir": "magi",
+      "id": "christmas-magi",
+      "name": "Волхвы",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2181,
+          "sha256": "e20f2f924eb72b9bf8eb7a7224cd923d8fd53f841fadaafdff7ed4b8475b00b5"
+        },
+        {
+          "name": "scene.frag",
+          "size": 5228,
+          "sha256": "813852590453e4a88ee8b53077ff29c051974fc4ae610bafb80bff8c14fbcd99"
+        },
+        {
+          "name": "milky.jpg",
+          "size": 70792,
+          "sha256": "384edeebabf2735255a4e610067ffe571bea046b57eac1c17e2c005781a8ea2f"
+        },
+        {
+          "name": "clouds.webp",
+          "size": 67524,
+          "sha256": "629d58fd805b562e7a85296ae7708c2de6fd34b55f037c9ceb91bf93ad661380"
+        },
+        {
+          "name": "far.webp",
+          "size": 105894,
+          "sha256": "573a0cdc1b7a74dd27ed41d513844d9b88e8de8e177275e936164ae707d16d89"
+        },
+        {
+          "name": "lights.png",
+          "size": 79233,
+          "sha256": "04934460c6cf29ec837de7168029851e41b5e5e0b53204fa4167d0d342bff9e8"
+        },
+        {
+          "name": "mid.webp",
+          "size": 178834,
+          "sha256": "8bb66c4301b4159fa78e4efb7f176c66a03d7bc415ee5ced0a4d49130dd6e19a"
+        },
+        {
+          "name": "near.webp",
+          "size": 75840,
+          "sha256": "947564bb02cc0e66d91367cebb3627fb247391bfe165108d1ed1bfd35c9c3cf7"
+        },
+        {
+          "name": "caravan.webp",
+          "size": 55350,
+          "sha256": "37667d6a750d636927fa5d6769da44272901f246839b22fdf49b8d7762d1a8b0"
+        },
+        {
+          "name": "lip.webp",
+          "size": 36758,
+          "sha256": "222de2df53f985d60db537bb3f0962334e360a55da8ee28dc208ed88d09ddc7e"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 31653,
+          "sha256": "2a7ba450671b04880556d1ff25e9979683d33087147cdb75f8f972eeef1d60d4"
+        }
+      ]
+    }
+  ]
+}

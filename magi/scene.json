@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "christmas-magi",
+  "name": "The Magi",
+  "ru": "Волхвы",
+  "cat": "nature",
+  "collections": ["xmas"],
+  "loop": 20,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "milky": "milky.jpg",
+    "clouds": "clouds.webp",
+    "far": "far.webp",
+    "lights": "lights.png",
+    "mid": "mid.webp",
+    "near": "near.webp",
+    "caravan": "caravan.webp",
+    "lip": "lip.webp"
+  },
+  "params": [
+    {"key": "parallax", "ru": "Движение камеры", "min": 0, "max": 1.8, "step": 0.01, "default": 1},
+    {"key": "starSize", "ru": "Размер звезды", "min": 0.4, "max": 1.5, "step": 0.01, "default": 1},
+    {"key": "starLight", "ru": "Сияние звезды", "min": 0, "max": 1.8, "step": 0.01, "default": 1},
+    {"key": "rays", "ru": "Луч над городом", "min": 0, "max": 1.8, "step": 0.01, "default": 0.85},
+    {"key": "horizon", "ru": "Закат у горизонта", "min": 0, "max": 1.6, "step": 0.01, "default": 1},
+    {"key": "skyStars", "ru": "Звёзды в небе", "min": 0, "max": 2, "step": 0.01, "default": 1},
+    {"key": "milkyWay", "ru": "Млечный Путь", "min": 0, "max": 1.6, "step": 0.01, "default": 0.8},
+    {"key": "meteor", "ru": "Падающая звезда", "min": 0, "max": 1.5, "step": 0.01, "default": 0.6},
+    {"key": "townLight", "ru": "Огни Вифлеема", "min": 0, "max": 1.8, "step": 0.01, "default": 1},
+    {"key": "lantern", "ru": "Фонарь каравана", "min": 0, "max": 1.8, "step": 0.01, "default": 1},
+    {"key": "sand", "ru": "Песчаный ветер", "min": 0, "max": 2, "step": 0.01, "default": 0.8},
+    {"key": "centerDim", "ru": "Затемнение центра", "min": 0, "max": 1, "step": 0.01, "default": 0.2}
+  ],
+  "colors": [
+    {"key": "skyColor", "ru": "Цвет неба", "default": "#16204d", "role": "bg"},
+    {"key": "starColor", "ru": "Цвет звезды", "default": "#ffd38a", "role": "c1"},
+    {"key": "glowColor", "ru": "Цвет заката", "default": "#e8946a", "role": "c2"},
+    {"key": "lampColor", "ru": "Цвет огней", "default": "#ffb24d", "fixed": true}
+  ]
+}
