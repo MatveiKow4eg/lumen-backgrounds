@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "christmas-tallinn-snow",
+  "name": "Christmas Tallinn",
+  "cat": "nature",
+  "collections": [
+    "xmas"
+  ],
+  "loop": 20,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "plate": "plate.webp"
+  },
+  "params": [
+    {
+      "key": "snow",
+      "name": "Snowfall",
+      "min": 0,
+      "max": 1.6,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "wind",
+      "name": "Wind",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.32
+    },
+    {
+      "key": "lights",
+      "name": "Festive lights",
+      "min": 0,
+      "max": 1.5,
+      "step": 0.01,
+      "default": 0.9
+    }
+  ],
+  "colors": [
+    {
+      "key": "glow",
+      "name": "Colour",
+      "default": "#ffb85a",
+      "role": "c1"
+    }
+  ]
+}

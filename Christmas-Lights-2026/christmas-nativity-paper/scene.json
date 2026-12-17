@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "christmas-nativity-paper",
+  "name": "Bethlehem",
+  "cat": "symbol",
+  "collections": [
+    "xmas"
+  ],
+  "loop": 20,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "plate": "plate.webp"
+  },
+  "params": [
+    {
+      "key": "star",
+      "name": "Star size",
+      "min": 0.45,
+      "max": 1.45,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "light",
+      "name": "Stable light",
+      "min": 0,
+      "max": 1.6,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "motion",
+      "name": "Camera motion",
+      "min": 0,
+      "max": 1.4,
+      "step": 0.01,
+      "default": 0.75
+    }
+  ],
+  "colors": [
+    {
+      "key": "glow",
+      "name": "Colour",
+      "default": "#ffcf86",
+      "role": "c1"
+    }
+  ]
+}
