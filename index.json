@@ -2,6 +2,21 @@
   "version": 3,
   "drops": [
     {
+      "id": "Christmas-Lights-2026",
+      "title": "Christmas Lights",
+      "category": "Christmas",
+      "date": "",
+      "text": "Six peaceful Christmas backgrounds, from a candlelit night and cathedral glass to snowfall, the journey of the Magi, Bethlehem and folded paper stars. Each scene is a seamless 20-second loop with live colour and motion controls.",
+      "backgrounds": [
+        "christmas-candlelight",
+        "christmas-gloria-glass",
+        "christmas-journey-kings",
+        "christmas-nativity-paper",
+        "christmas-nordic-paper",
+        "christmas-tallinn-snow"
+      ]
+    },
+    {
       "id": "christmas-ornaments",
       "title": "Christmas Ornaments",
       "category": "Christmas",
@@ -13,6 +28,186 @@
     }
   ],
   "backgrounds": [
+    {
+      "type": "pack",
+      "dir": "christmas-candlelight",
+      "id": "christmas-candlelight",
+      "name": "Holy Night",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 797,
+          "sha256": "6ef7c8d906bb83479d8e425228b6c6409eefcaced455a23b530e2f371f890782"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2205,
+          "sha256": "0f7400bcb683a53d2e3275ab43c695c5a58597e80bb80422f31e80a96a2dc80e"
+        },
+        {
+          "name": "plate.webp",
+          "size": 78492,
+          "sha256": "ba1346583c7f6eed1ea661a9bcffd6929ef805b57ce717c9e732dd6dc3d82cef"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 36412,
+          "sha256": "2ada8c2377a7c818aadbfda6052f7328f928c1a817f48df2735a72c4f052ebae"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-candlelight"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-gloria-glass",
+      "id": "christmas-gloria-glass",
+      "name": "Gloria",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 798,
+          "sha256": "05afa6e5fc77e0b5e3f96171fa7cf80f896fe27ff01ca50ba1ad66ac01f4005b"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1930,
+          "sha256": "4c35394aa40c0983dc816cc2148d8154a84fd07dfb5183f39d7615b3b278e61c"
+        },
+        {
+          "name": "plate.webp",
+          "size": 433186,
+          "sha256": "19498327eb97595a079bdc81f1343b3b45230436d69bb9a058e777b0599cf842"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 97057,
+          "sha256": "165c5892124c893aec0b8d71d5b3252dad9f9ef2c92b215875d6f0979f52e8c5"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-gloria-glass"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-journey-kings",
+      "id": "christmas-journey-kings",
+      "name": "Three Kings",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 840,
+          "sha256": "6f1f4929476c77f512a794d99b9469aa509be5c82f8737ec4d1279f0a32d5581"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1956,
+          "sha256": "1f3ecb386cbc74be282af2d26e18deaee9391074556a2134e16c2a2bc87f197f"
+        },
+        {
+          "name": "plate.webp",
+          "size": 375004,
+          "sha256": "192878ee1948e89d1f6a372416037d12ea1d7c16c05b635c0d31f80e4118c2c2"
+        },
+        {
+          "name": "riders.webp",
+          "size": 406724,
+          "sha256": "830bfd3a58bf2b3588fbdb7d3e007dd9b951bf930a18adca3758aefb48b53bb6"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 42961,
+          "sha256": "9b433f10b2d10570ab5f3912e32d3b4291a849562e712ae1aff7d48d1824d693"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-journey-kings"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-nativity-paper",
+      "id": "christmas-nativity-paper",
+      "name": "Bethlehem",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 806,
+          "sha256": "63b346e98b50c64639a60f43ec3a93deb141cece3b5b594d471b4959f2a65a90"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1719,
+          "sha256": "6c243e1f31007b701454dcc7ec4d4374d1442883af2e29938a16c441a34b37ab"
+        },
+        {
+          "name": "plate.webp",
+          "size": 182692,
+          "sha256": "902742541475f161df1f75dc6dd3f333b260cad05c9ded8426581361b7079e49"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 49137,
+          "sha256": "4e71d13bad3fa124d58170671e1b2c536630645932c4b87745db06723030770a"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-nativity-paper"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-nordic-paper",
+      "id": "christmas-nordic-paper",
+      "name": "Nordic Christmas",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 769,
+          "sha256": "3e368d706d8e1ec593bae1d5f378d75049ea99fc900db35e4a306301a803e87b"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2928,
+          "sha256": "c27d2ee97754b3c783c55eb16ff3e311e660c03596843825a844998f1111d39e"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 44616,
+          "sha256": "0b3b3c0d883bd694dbc1db3561704fc7d7f0740a9671ad9cae57d1dc63f95c41"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-nordic-paper"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-tallinn-snow",
+      "id": "christmas-tallinn-snow",
+      "name": "Christmas Tallinn",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 800,
+          "sha256": "5a052b8702a122692d59df49482cd227e6017bd89890afaf2cf5f507cc0df852"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2047,
+          "sha256": "94bc331819b3b439504753b06e39c0eb1c32a0e04337dcbe092f23be7aeaa4dd"
+        },
+        {
+          "name": "plate.webp",
+          "size": 395806,
+          "sha256": "1bd29224e0be60251dd85c41db574833aa767a09f0f9bed5a2c3183522b6b380"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 87744,
+          "sha256": "942116f88c01fe24f0f80daf09baf59be0b5945e9b8fb35953ff57b804a5b8b9"
+        }
+      ],
+      "drop": "Christmas-Lights-2026",
+      "path": "Christmas-Lights-2026/christmas-tallinn-snow"
+    },
     {
       "type": "pack",
       "dir": "ornaments",
