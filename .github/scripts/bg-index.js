@@ -38,7 +38,11 @@ function pack(rel, drop) {
       if (buf.length > MAX) throw new Error('файл больше 8 МБ: ' + f);
       files.push({ name: f, size: buf.length, sha256: crypto.createHash('sha256').update(buf).digest('hex') });
     }
-    for (const q of sc.params || []) if (!/^\w+$/.test(q.key || '') || !isFinite(+q.min) || !isFinite(+q.max)) throw new Error('ползунок без key/min/max');
+    for (const q of sc.params || []) {
+      if (!/^\w+$/.test(q.key || '')) throw new Error('настройка без key');
+      if (q.type === 'select') { if (!Array.isArray(q.options) || !q.options.length || !q.options.every(o => Array.isArray(o) && isFinite(+o[0]))) throw new Error(`переключатель ${q.key}: options = [[число, "название"], …]`); }
+      else if (!isFinite(+q.min) || !isFinite(+q.max)) throw new Error(`ползунок ${q.key} без min/max`);
+    }
     ids[sc.id] = rel; dirs[d] = rel;
     const e = { type: 'pack', dir: d, id: sc.id, name: sc.ru || sc.name || sc.id, files };
     if (drop) { e.drop = drop; e.path = rel; }
