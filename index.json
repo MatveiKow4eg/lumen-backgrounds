@@ -27,6 +27,19 @@
       ]
     },
     {
+      "id": "Christmas-Ornament-Reference",
+      "title": "Christmas Ornaments: Radiance",
+      "category": "Christmas",
+      "date": "",
+      "text": "Four luminous Christmas backgrounds with a rich cobalt, magenta and gold palette. Independent color controls, subtle sphere motion, moving illumination, sparkling stars, and animated dark film grain. Choose an original, canopy, diagonal or garland composition for worship, welcome slides and service announcements.\n\nIncludes a 1920 × 1080 cover and ten optional OFL font styles in Typography. Install the fonts on your system and select them in Lumen's text editor. No text is baked into the backgrounds.\n\nThe Original composition uses a user-supplied reference, with public redistribution permission confirmed by the repository owner. The three additional compositions are newly generated artwork.",
+      "backgrounds": [
+        "christmas-ornament-reference",
+        "ornament-canopy",
+        "ornament-diagonal",
+        "ornament-garland"
+      ]
+    },
+    {
       "id": "Easter-Ink-2027",
       "title": "Easter Ink",
       "category": "Easter",
@@ -286,6 +299,166 @@
       ],
       "drop": "Christmas-Lights-2026",
       "path": "Christmas-Lights-2026/christmas-tallinn-snow"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-ornament-reference",
+      "id": "christmas-ornament-reference",
+      "name": "Ornament Original",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2464,
+          "sha256": "110320204e6dc3e3a8ed5ad1d209a28be11a93ec30e370b59e75af1fe31ec586"
+        },
+        {
+          "name": "scene.frag",
+          "size": 3488,
+          "sha256": "38913b39b9f25e599d13f38a95d26898d013f2d21c390ba55ea506333daf8f0a"
+        },
+        {
+          "name": "art.webp",
+          "size": 171860,
+          "sha256": "f8f9242f406665eac6bcd8c1c87d834fe25f312ecc8f1ea9fd5eadc04f8e74ce"
+        },
+        {
+          "name": "mask-a.webp",
+          "size": 44752,
+          "sha256": "80d1302a8b6e92bf95e2ccf1263d8bfae08c099df6a35675eb511261966923c9"
+        },
+        {
+          "name": "mask-b.webp",
+          "size": 50706,
+          "sha256": "f825113ad772c7a6228328852e517d5c5440b13ad521310262d30d94cdb2e387"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 91246,
+          "sha256": "98fdc6e450af3d1fa0bd345adba63bf3b29aac19ec2ec1eabd9dafd7ed1475a3"
+        }
+      ],
+      "drop": "Christmas-Ornament-Reference",
+      "path": "Christmas-Ornament-Reference/christmas-ornament-reference"
+    },
+    {
+      "type": "pack",
+      "dir": "ornament-canopy",
+      "id": "ornament-canopy",
+      "name": "Ornament Canopy",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2449,
+          "sha256": "c3385ff5429aeaba1c96df54fbfba68b034887807d3051a19c568466e51c4d3e"
+        },
+        {
+          "name": "scene.frag",
+          "size": 3898,
+          "sha256": "34cd5f566e51bccdc9d3d75d20a4d3f892b6471829ad1e3fba5660e3473ca5ec"
+        },
+        {
+          "name": "art.webp",
+          "size": 306838,
+          "sha256": "c0672abd1cf3dbfe1f1c5ce7abfc12e789b96b631846c58f849d7764b9ef94cf"
+        },
+        {
+          "name": "mask-a.webp",
+          "size": 46642,
+          "sha256": "0c60c1b19f7ec3017284e68cbc02e650103af86ba579df94d942e0c0a1366d89"
+        },
+        {
+          "name": "mask-b.webp",
+          "size": 41498,
+          "sha256": "05b0cdb17c9824684ba99b275e918a78babf64f9359552ffc12877fca1affcf1"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 67081,
+          "sha256": "a9b8d1125dffa3f991f21b274a9988cbb5eb3f6bc4f46d4c8acaf248c64e88b3"
+        }
+      ],
+      "drop": "Christmas-Ornament-Reference",
+      "path": "Christmas-Ornament-Reference/ornament-canopy"
+    },
+    {
+      "type": "pack",
+      "dir": "ornament-diagonal",
+      "id": "ornament-diagonal",
+      "name": "Ornament Diagonal",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2456,
+          "sha256": "a263d7a1ab563b04b9057512120c0a5736ca68cb2448357261e2739281fef013"
+        },
+        {
+          "name": "scene.frag",
+          "size": 3691,
+          "sha256": "5a4041c839c2cc0de84ac852d1e43d8761866327299c8e9012a6f327763ac43b"
+        },
+        {
+          "name": "art.webp",
+          "size": 283620,
+          "sha256": "5f38b394f90dc0a54e156c891d38e3184cb858e5a52771df8141b77d68f4c64f"
+        },
+        {
+          "name": "mask-a.webp",
+          "size": 44812,
+          "sha256": "7963fc0f2438249cd2406961f99987681f71a804ec6365f0a79e8def455b40c3"
+        },
+        {
+          "name": "mask-b.webp",
+          "size": 44684,
+          "sha256": "cb5f3017a27dc4a6c16881b5586b73ae83e18c8b558c864c35b262641e346b7f"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 63653,
+          "sha256": "5ef92f1a9bd77fc54e96e757097b303fcc37ec059f9d01a40c95abae8b8497eb"
+        }
+      ],
+      "drop": "Christmas-Ornament-Reference",
+      "path": "Christmas-Ornament-Reference/ornament-diagonal"
+    },
+    {
+      "type": "pack",
+      "dir": "ornament-garland",
+      "id": "ornament-garland",
+      "name": "Ornament Garland",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 2450,
+          "sha256": "d797e4c2f6e7e6ee8fa857fe07705664596abc5155039d057e034a8f355a27cb"
+        },
+        {
+          "name": "scene.frag",
+          "size": 3903,
+          "sha256": "a3d15aa838a0a2f977868c25fb2cd3c47ec9f40739829d7898cfdd29b1a01ff5"
+        },
+        {
+          "name": "art.webp",
+          "size": 295380,
+          "sha256": "47754b77c68002171825ad1d809c294890738af90e6172a02b8295d49cdcf402"
+        },
+        {
+          "name": "mask-a.webp",
+          "size": 48396,
+          "sha256": "628e41693b3453ed8f4c69e22160325c4137dd106445872a7cfc3526dcf8bfd6"
+        },
+        {
+          "name": "mask-b.webp",
+          "size": 65924,
+          "sha256": "f1080d723d3c97ece014cf3ad54d167dc0e0c89d86311fc371442e518d85b81b"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 68128,
+          "sha256": "d10b7c6803b821b68d7ad7f9dec0f43df85ef8f50cde69dcb69ad21723bb26bd"
+        }
+      ],
+      "drop": "Christmas-Ornament-Reference",
+      "path": "Christmas-Ornament-Reference/ornament-garland"
     },
     {
       "type": "pack",
