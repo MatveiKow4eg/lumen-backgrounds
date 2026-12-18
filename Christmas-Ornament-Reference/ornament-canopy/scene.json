@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "id": "ornament-canopy",
+  "name": "Ornament Canopy",
+  "cat": "abstract",
+  "collections": [
+    "xmas"
+  ],
+  "loop": 30,
+  "shader": "scene.frag",
+  "preview": "preview.jpg",
+  "textures": {
+    "art": "art.webp",
+    "maska": "mask-a.webp",
+    "maskb": "mask-b.webp"
+  },
+  "params": [
+    {
+      "key": "motion",
+      "name": "Ornament movement",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.45
+    },
+    {
+      "key": "lightshift",
+      "name": "Moving highlights",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.35
+    },
+    {
+      "key": "sparkle",
+      "name": "Star shimmer",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.65
+    },
+    {
+      "key": "stars",
+      "name": "Stars brightness",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 1
+    },
+    {
+      "key": "dust",
+      "name": "Floating particles",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.45
+    },
+    {
+      "key": "grain",
+      "name": "Dark film grain",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.55
+    },
+    {
+      "key": "flicker",
+      "name": "Film flicker",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.4
+    },
+    {
+      "key": "darkness",
+      "name": "Darkness",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.02
+    },
+    {
+      "key": "vignette",
+      "name": "Vignette",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.08
+    }
+  ],
+  "colors": [
+    {
+      "key": "backdrop",
+      "name": "Background",
+      "default": "#201523",
+      "role": "bg"
+    },
+    {
+      "key": "centerball",
+      "name": "Accent sphere",
+      "default": "#24155c",
+      "role": "c1"
+    },
+    {
+      "key": "sapphire",
+      "name": "Blue ornaments",
+      "default": "#2418c8",
+      "role": "c2"
+    },
+    {
+      "key": "ruby",
+      "name": "Pink ornaments",
+      "default": "#e81d77"
+    },
+    {
+      "key": "amber",
+      "name": "Orange ornaments",
+      "default": "#f27618"
+    },
+    {
+      "key": "darkball",
+      "name": "Dark ornaments",
+      "default": "#2a1c39"
+    },
+    {
+      "key": "gild",
+      "name": "Stars and rims",
+      "default": "#ffd376"
+    }
+  ],
+  "text": {
+    "title": "WELCOME",
+    "subtitle": "We're glad you're here",
+    "x": 0.49,
+    "y": 0.57
+  }
+}
