@@ -2,6 +2,16 @@
   "version": 3,
   "drops": [
     {
+      "id": "Bethlehem-Night",
+      "title": "The Road to Bethlehem",
+      "category": "Christmas",
+      "date": "",
+      "text": "An original painterly night landscape with an illuminated horizon and the Bethlehem star. Delicate cloud movement, independently adjustable sky and landscape palette, warm horizon glow and star pulse. The land and travelers remain still.",
+      "backgrounds": [
+        "road-to-bethlehem"
+      ]
+    },
+    {
       "id": "Christmas-Lights-2026",
       "title": "Christmas Lights",
       "category": "Christmas",
@@ -17,6 +27,40 @@
       ]
     },
     {
+      "id": "Easter-Ink-2027",
+      "title": "Easter Ink",
+      "category": "Easter",
+      "date": "",
+      "text": "Five original Easter and Good Friday backgrounds inspired by vintage screen printing. Recolour the shadow, accent and light inks independently, tune the movement, light sweep and animated grain, and add your own lyrics or announcements. Every background loops seamlessly.",
+      "backgrounds": [
+        "easter-ink-calvary-dawn",
+        "easter-ink-crown-thorns",
+        "easter-ink-empty-tomb",
+        "easter-ink-garden-cross",
+        "easter-ink-risen-light"
+      ]
+    },
+    {
+      "id": "Obsidian-Flow",
+      "title": "Obsidian Flow",
+      "category": "Abstract",
+      "date": "",
+      "text": "Experimental abstract liquid-metal texture. Slow pigment drift, moving highlights along the silver veins, luminous pulses and fine floating particles, with independent palette controls. Designed for worship lyrics or ambient stage backgrounds.",
+      "backgrounds": [
+        "obsidian-flow"
+      ]
+    },
+    {
+      "id": "Still-Small-Light",
+      "title": "Still Small Light",
+      "category": "Christmas",
+      "date": "",
+      "text": "An expressive oil-painted Christmas sky, with slow-moving brushwork and the quiet glow of Bethlehem. Five compositions include abstract skies, the star alone and three placements of the Nativity. Recolour the dark pigment, light pigment and illumination independently. The art leaves room for your own messages and lyrics.",
+      "backgrounds": [
+        "christmas-still-small-light"
+      ]
+    },
+    {
       "id": "christmas-ornaments",
       "title": "Christmas Ornaments",
       "category": "Christmas",
@@ -28,6 +72,41 @@
     }
   ],
   "backgrounds": [
+    {
+      "type": "pack",
+      "dir": "road-to-bethlehem",
+      "id": "road-to-bethlehem",
+      "name": "The Road to Bethlehem",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1609,
+          "sha256": "fce55fc0bfcac7b29e7ac16e5ec2c41c4ff219dd3e353a89998298220382a290"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2253,
+          "sha256": "da723645f35d7e821dabda0f2771333089feb320c2882173be18c84c9c87d9fd"
+        },
+        {
+          "name": "art.webp",
+          "size": 716858,
+          "sha256": "227b87061835eebae530dbb815930d9bccecf670a18b148741782e53baff049b"
+        },
+        {
+          "name": "landmask.webp",
+          "size": 12628,
+          "sha256": "f8f616345172e0cff010bd7c42ab7924ba9982de676ede703ddd60c1ab8233f3"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 91592,
+          "sha256": "1c234251b04d4b9ef51e9eda6b6b38350a848c7bf5434edeb684f33a1fd685b6"
+        }
+      ],
+      "drop": "Bethlehem-Night",
+      "path": "Bethlehem-Night/road-to-bethlehem"
+    },
     {
       "type": "pack",
       "dir": "christmas-candlelight",
@@ -207,6 +286,221 @@
       ],
       "drop": "Christmas-Lights-2026",
       "path": "Christmas-Lights-2026/christmas-tallinn-snow"
+    },
+    {
+      "type": "pack",
+      "dir": "easter-ink-calvary-dawn",
+      "id": "easter-ink-calvary-dawn",
+      "name": "Calvary Dawn",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1047,
+          "sha256": "4aefad654aa8286a838da21e7dfbe975e1d83e7b7e6197e3a862631ef6a24041"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1848,
+          "sha256": "87fc0a4f3d7922c324c08bb82beaf203ec1dac7db85186a7b6f8c11a3ef28462"
+        },
+        {
+          "name": "art.webp",
+          "size": 910578,
+          "sha256": "3300b03d111c6e5083ad92fc2271639b4d56e0b5fc29c78d8ac2ef0c01460ffd"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 130564,
+          "sha256": "cf7558ad46ca37578a5dbb8e2b967d89a0d1d9dcb57666b3129c2bcc2629bf49"
+        }
+      ],
+      "drop": "Easter-Ink-2027",
+      "path": "Easter-Ink-2027/easter-ink-calvary-dawn"
+    },
+    {
+      "type": "pack",
+      "dir": "easter-ink-crown-thorns",
+      "id": "easter-ink-crown-thorns",
+      "name": "Crown of Thorns",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1050,
+          "sha256": "86fd632b6b56e21a93072159d41af3af69ec86cc5273b23601cda51f359a28ad"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1848,
+          "sha256": "c34c33893d31015fd2e1ade3cf6d6a57987bc8be1a503c188f0936c93e8787f9"
+        },
+        {
+          "name": "art.webp",
+          "size": 879508,
+          "sha256": "91d4a6a2691979fa79325ba7875c5f724d60fc5dc3701767c82a5926300380ed"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 131091,
+          "sha256": "34f90b7c49b40f1de64cdd373e448080215296588f6d8e71de2dab6b61260a0e"
+        }
+      ],
+      "drop": "Easter-Ink-2027",
+      "path": "Easter-Ink-2027/easter-ink-crown-thorns"
+    },
+    {
+      "type": "pack",
+      "dir": "easter-ink-empty-tomb",
+      "id": "easter-ink-empty-tomb",
+      "name": "The Empty Tomb",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1047,
+          "sha256": "8d4f9dcf518b7e0db975b2f03a4d3044682966ee4f7b8b164558420629ddefd5"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1848,
+          "sha256": "7844b6ed12fc854d14abd1dcd6fd90bbd07d1fb459202aa795136ce9ea95f084"
+        },
+        {
+          "name": "art.webp",
+          "size": 902294,
+          "sha256": "1c55496a42e419912eb5cea2c317f2471b7c31b5170aecc6a1c8bc3a5463ce93"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 135643,
+          "sha256": "a6da30e69a0d7bf97454357b7642ff953a6c8cf63cef40b9db002dc6c1b3f3f4"
+        }
+      ],
+      "drop": "Easter-Ink-2027",
+      "path": "Easter-Ink-2027/easter-ink-empty-tomb"
+    },
+    {
+      "type": "pack",
+      "dir": "easter-ink-garden-cross",
+      "id": "easter-ink-garden-cross",
+      "name": "Garden of Grace",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1050,
+          "sha256": "61ff521921cabf6ed28b20a6b7651430e2c1e4293d6c0d74c8dadc04e39421e1"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1848,
+          "sha256": "e20b312d72a6d0e7231b752fad8de87185c02a481b4bce68e08666faf4622163"
+        },
+        {
+          "name": "art.webp",
+          "size": 930748,
+          "sha256": "75383440fc2b405f6a32a72a81cc184c1d41119f5c00cb221d8e21edab24badc"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 153008,
+          "sha256": "0669348755b857ad300952b64dba4b7517e6b4cbf4b32d21e5fafd255610fd14"
+        }
+      ],
+      "drop": "Easter-Ink-2027",
+      "path": "Easter-Ink-2027/easter-ink-garden-cross"
+    },
+    {
+      "type": "pack",
+      "dir": "easter-ink-risen-light",
+      "id": "easter-ink-risen-light",
+      "name": "Risen Light",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1045,
+          "sha256": "8cab98aae9cbe9b16e90454ecea65f777e761240914d6fbb57c1b4fe22a34d38"
+        },
+        {
+          "name": "scene.frag",
+          "size": 1848,
+          "sha256": "104804e580ee06bd09465a6e044514929ce187a7843c904ecf24ea87ee667e14"
+        },
+        {
+          "name": "art.webp",
+          "size": 1057896,
+          "sha256": "ae8f2047794acda0c9014a1ebcbe1eec3f4d073f45af77029cd17b38b0052cd8"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 150493,
+          "sha256": "ad5cd00f1ec7710b9a8adb356595b3207b6ed7e85546cf7e03b703e10d165d0a"
+        }
+      ],
+      "drop": "Easter-Ink-2027",
+      "path": "Easter-Ink-2027/easter-ink-risen-light"
+    },
+    {
+      "type": "pack",
+      "dir": "obsidian-flow",
+      "id": "obsidian-flow",
+      "name": "Obsidian Flow",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1551,
+          "sha256": "f3d0a3029956b424542bd3a41a81ad25dd6c3bf2dde6552d7190df50a0e46ce7"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2802,
+          "sha256": "d31bdb31b47018c311d62f308a9c69f38f5713508852cdd3487fcda4db7dc2a7"
+        },
+        {
+          "name": "art.webp",
+          "size": 554754,
+          "sha256": "61f6f3b095db56db244bae4373a41dcde31c143e430249429f5db0285deb446f"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 100219,
+          "sha256": "9e06baf12eb5a675cd90a7523b443daebbea4c5c9c6159248e1c7b5497a66fe4"
+        }
+      ],
+      "drop": "Obsidian-Flow",
+      "path": "Obsidian-Flow/obsidian-flow"
+    },
+    {
+      "type": "pack",
+      "dir": "christmas-still-small-light",
+      "id": "christmas-still-small-light",
+      "name": "Still Small Light",
+      "files": [
+        {
+          "name": "scene.json",
+          "size": 1523,
+          "sha256": "6024d54736a9248ad2ad7779a56dc5ba294988054c2eb54de1ced79ebc7ee344"
+        },
+        {
+          "name": "scene.frag",
+          "size": 2900,
+          "sha256": "7500ecdfd53a40f0c599c5d5adb1fc83b60183c982324fce95458d21d238dbb6"
+        },
+        {
+          "name": "sky.webp",
+          "size": 765536,
+          "sha256": "371d81aaeaf10ebe0858a68a31516932ffe36878ae1b9be66d904a32d910c492"
+        },
+        {
+          "name": "family.webp",
+          "size": 565478,
+          "sha256": "97ab03814b3d3506fcaab12752be26df595d9e72187cdb62771cf95a9bd4cb81"
+        },
+        {
+          "name": "preview.jpg",
+          "size": 64115,
+          "sha256": "71b0eeec0aa3b29d727986c7f15a7b20dca01bab16f8cc59f25f065e4759ffd2"
+        }
+      ],
+      "drop": "Still-Small-Light",
+      "path": "Still-Small-Light/christmas-still-small-light"
     },
     {
       "type": "pack",
