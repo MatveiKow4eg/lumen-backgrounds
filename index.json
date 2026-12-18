@@ -80,8 +80,8 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 1609,
-          "sha256": "fce55fc0bfcac7b29e7ac16e5ec2c41c4ff219dd3e353a89998298220382a290"
+          "size": 1718,
+          "sha256": "b2ead7f49ce73ad19b93af99de4ac84ee26322644ebe64fb53c465986309b026"
         },
         {
           "name": "scene.frag",
