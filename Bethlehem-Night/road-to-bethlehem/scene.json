@@ -87,5 +87,11 @@
       "name": "Star colour",
       "default": "#ffe5ad"
     }
-  ]
+  ],
+  "text": {
+    "title": "O HOLY NIGHT",
+    "subtitle": "Christ is born",
+    "x": 0.5,
+    "y": 0.44
+  }
 }

@@ -82,6 +82,7 @@ ornaments/
 - `loop` — length of the seamless loop in seconds.
 - `params` — sliders (`min`, `max`, `step`) and switches (`"type": "select"` with `options`). Keep them few.
 - `colors` — `role: c1 | c2 | bg` follows Lumen's palettes and colour picker; `fixed: true` never changes. "Original colours" = the `default` values.
+- `text` (optional, Lumen 1.9+) — the words and place the background suggests for Lumen's text over the background: `{"title", "subtitle", "x", "y"}`, `x`/`y` from 0 to 1. The text is off until the operator turns it on.
 
 ### Shader
 

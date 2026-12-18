@@ -87,6 +87,7 @@ Update text shown in Lumen's "New backgrounds" window. Paragraphs separated by a
 - `collections`: `["xmas"]` or `["easter"]` (ids starting with `christmas-` / `easter-` are added automatically).
 - `params`: sliders (`min`, `max`, `step`, `default`) or a switch (`"type": "select"`, `options: [[number, "label"], …]`). Keys: `^\w+$`.
 - `colors`: `role` is `c1`, `c2` or `bg` (follows Lumen's palettes and colour picker); `fixed: true` never changes. The defaults form the "Original colours" palette.
+- `text` (optional, Lumen 1.9+): the words and place the background suggests for Lumen's "Text over the background": `{"title": "O HOLY NIGHT", "subtitle": "Christ is born", "x": 0.5, "y": 0.44}` (`x`, `y` = centre of the text, 0–1 of the screen). Lumen shows it as a quick button; text stays off until the operator turns it on. Never draw words into the shader or the art itself.
 
 ### The shader (GLSL ES 1.0, fragment only)
 
