@@ -65,20 +65,73 @@ vec3 cs_star(vec3 color,vec2 p,vec2 center,float amount){
  float cross=exp(-abs(d.x)/18.-abs(d.y)*1.3)+exp(-abs(d.y)/18.-abs(d.x)*1.3);
  return color+c_glow*amount*(.037*halo+.028*core+.022*cross)*(1.+pulse*.58);
 }
+
+// Cutout animation: the real source photograph is always sampled at the unchanged UV.
+// Only separately extracted RGBA foreground layers rotate around their actual branch roots.
+vec4 cs_patch(sampler2D image, vec2 p, vec2 origin, vec2 size) {
+    vec2 uv=(p-origin)/size;
+    if(uv.x<0. || uv.y<0. || uv.x>1. || uv.y>1.) return vec4(0.);
+    return texture2D(image,uv);
+}
+vec4 cs_branch(sampler2D image,vec2 p,vec2 origin,vec2 size,vec2 pivot,float angle) {
+    float a=sin(angle),b=cos(angle);
+    // Inverse rigid rotation of the isolated layer, NOT deformation of the background.
+    vec2 d=p-pivot;
+    vec2 q=vec2(b*d.x+a*d.y,-a*d.x+b*d.y)+pivot;
+    return cs_patch(image,q,origin,size);
+}
+// Smoke is made of independent expanding, buoyant puffs with continuous age.
+// The cap is the fixed emitter; puffs advect upwards and disperse as they age.
+float cs_vnoise(vec2 p){
+ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f);
+ return mix(mix(cs_hash(i),cs_hash(i+vec2(1.,0.)),f.x),mix(cs_hash(i+vec2(0.,1.)),cs_hash(i+vec2(1.,1.)),f.x),f.y);
+}
+float cs_smoke_puffs(vec2 p,vec2 foot,float height,float drift,float radius,float seed) {
+    vec2 v=p-foot;
+    if(v.y>3. || v.y < -height-50. || v.x < -radius*4. || v.x>drift+radius*5.) return 0.;
+    float phase=T/LOOP;
+    float density=0.;
+    for(int n=0;n<11;n++){
+        float i=float(n);
+        float h=cs_hash(vec2(i+seed*3.1,seed+4.4));
+        float a=fract(phase*2.+i/11.+seed*.157);
+        float rise=a*height;
+        float spread=mix(radius*.26,radius*1.65,a);
+        float wav=sin(TAU*(a*1.7+h)+seed)*a*radius*.54;
+        vec2 center=foot+vec2(drift*pow(a,1.25)+wav,-rise);
+        vec2 d=(p-center)/vec2(spread*(.85+.28*h),spread*(1.12+.32*h));
+        float swirl=1.+.16*sin(d.x*3.4+d.y*2.7+h*TAU+a*11.)
+                         +.09*sin(d.x*5.7-d.y*4.4+a*17.+h*8.);
+        float fade=smoothstep(0.,.065,a)*(1.-smoothstep(.48,1.,a));
+        float detail=cs_vnoise(d*2.35+vec2(h*14.,a*5.5))*.66+cs_vnoise(d*5.2+vec2(h*27.,a*8.6))*.34;
+        float puff=exp(-dot(d,d)*max(.68,swirl))*fade*(.080+.070*h)*(.36+.94*detail);
+        density += puff;
+    }
+    return min(density,.48)*(1.-smoothstep(-2.,3.,v.y));
+}
+vec3 cs_smoke_over(vec3 col,vec2 p,vec2 foot,float height,float drift,float radius,float seed,float amount){
+    float dens=cs_smoke_puffs(p,foot,height,drift,radius,seed)*amount;
+    return mix(col,vec3(.62,.67,.73),clamp(dens,0.,.6));
+}
+
 void main(){
  vec2 uv=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/R;
  vec2 p=uv*CS_SIZE;
  vec3 mask=texture2D(tex_fx,uv).rgb;
- // Soft, local warping of foliage/curtain edges only — no whole image movement.
- float sway=cs_wave(2.,p.y*.007+p.x*.004)+.42*cs_wave(3.,p.x*.008-p.y*.005+1.7);
- vec2 delta=vec2(sway, .28*cs_wave(2.,p.x*.007+p.y*.005+1.2))*mask.r*p_air*2.9;
-  delta.x+=p_air*cs_soft(p,vec2(1210.33,302.26),vec2(27.00,51.04))*7.*cs_wave(2.,p.y*.054+0.00);
-  delta.x+=p_air*cs_soft(p,vec2(1367.66,355.68),vec2(25.00,40.60))*7.*cs_wave(2.,p.y*.054+2.70);
- vec3 col=texture2D(tex_photo,clamp(uv+delta/CS_SIZE,vec2(.001),vec2(.999))).rgb;
+ vec3 col=texture2D(tex_photo,uv).rgb;
+ float activeAir=smoothstep(0.,.12,p_air);
+ vec4 skyPlate=cs_patch(tex_clean,p,vec2(912.,0.),vec2(470.,399.));
+ col=mix(col,skyPlate.rgb,skyPlate.a*activeAir);
+ float turn0=p_air*0.0190*(.70*cs_wave(3.,0.600)+.30*cs_wave(5.,2.200));
+ vec4 leaf0=cs_branch(tex_branch0,p,vec2(911.,0.),vec2(283.,222.),vec2(930.144,57.386),turn0);
+ col=mix(col,leaf0.rgb,leaf0.a*activeAir);
+ float turn1=p_air*0.0310*(.70*cs_wave(3.,2.100)+.30*cs_wave(5.,3.700));
+ vec4 leaf1=cs_branch(tex_branch1,p,vec2(1171.,0.),vec2(127.,120.),vec2(1240.191,0.000),turn1);
+ col=mix(col,leaf1.rgb,leaf1.a*activeAir);
+ col=cs_smoke_over(col,p,vec2(1191.962,344.315),133.135,44.785,14.928,1.600,p_air);
+ col=cs_smoke_over(col,p,vec2(1312.536,394.814),95.260,33.301,11.483,4.200,p_air);
   col+=vec3(.76,.87,1.)*cs_stars(p)*mask.b*.20*p_light;
   float flake=cs_snowfall(p)*p_atmo; col=mix(col,vec3(.83,.90,1.),clamp(flake,0.,.70));
-  col=mix(col,vec3(.57,.62,.68), .18*p_air*cs_smoke(p,vec2(1194.26,355.79),101.00,10.33,1.00));
-  col=mix(col,vec3(.57,.62,.68), .18*p_air*cs_smoke(p,vec2(1351.58,398.26),80.34,8.04,3.70));
   col=cs_lamp(col,p,vec2(91.87,387.93),vec2(109.09,131.99),p_light,0.40);
   col=cs_lamp(col,p,vec2(322.68,404.00),vec2(126.32,126.25),p_light,1.61);
   col=cs_lamp(col,p,vec2(653.40,394.81),vec2(91.87,84.93),p_light,2.82);

@@ -24,7 +24,7 @@
     },
     {
       "key": "air",
-      "name": "Curtain sway",
+      "name": "Window light shimmer",
       "min": 0,
       "max": 1.6,
       "step": 0.01,

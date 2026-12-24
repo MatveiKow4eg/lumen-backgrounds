@@ -69,10 +69,10 @@ void main(){
  vec2 uv=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/R;
  vec2 p=uv*CS_SIZE;
  vec3 mask=texture2D(tex_fx,uv).rgb;
- // Soft, local warping of foliage/curtain edges only — no whole image movement.
- float sway=cs_wave(2.,p.y*.007+p.x*.004)+.42*cs_wave(3.,p.x*.008-p.y*.005+1.7);
- vec2 delta=vec2(sway, .28*cs_wave(2.,p.x*.007+p.y*.005+1.2))*mask.r*p_air*2.9;
- vec3 col=texture2D(tex_photo,clamp(uv+delta/CS_SIZE,vec2(.001),vec2(.999))).rgb;
+ vec3 col=texture2D(tex_photo,uv).rgb;
+ // The room and window frames are stationary. Only a gentle light shimmer on the glass moves.
+ float reflected=.5+.5*cs_wave(2.,1.4);
+ col+=vec3(.30,.44,.68)*mask.g*p_air*.018*reflected;
   float wSnow=cs_snowfall(p*1.12)*mask.g*p_atmo; col=mix(col,vec3(.80,.89,1.),clamp(wSnow*1.04,0.,.6));
   col=cs_lamp(col,p,vec2(779.71,547.46),vec2(97.61,137.73),p_light,1.4);
   gl_FragColor=vec4(clamp(col,0.,1.),1.);

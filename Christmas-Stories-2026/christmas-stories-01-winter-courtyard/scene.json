@@ -11,7 +11,10 @@
   "preview": "preview.jpg",
   "textures": {
     "photo": "photo.webp",
-    "fx": "fx.png"
+    "fx": "fx.png",
+    "clean": "clean.png",
+    "branch0": "branch0.png",
+    "branch1": "branch1.png"
   },
   "params": [
     {
@@ -24,7 +27,7 @@
     },
     {
       "key": "air",
-      "name": "Breeze and smoke",
+      "name": "Branch sway and chimney smoke",
       "min": 0,
       "max": 1.6,
       "step": 0.01,
