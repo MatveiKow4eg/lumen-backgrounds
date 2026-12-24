@@ -44,7 +44,7 @@
       "title": "Christmas Stories",
       "category": "Christmas",
       "date": "2026-12-24",
-      "text": "Six cinematic winter scenes and a timed shooting-star cue for the Christmas story: falling snow, warm lamplight, swaying branches, a star over Bethlehem, and a quiet room filled with golden light. Each background is a seamless, real-time animated scene with independent controls for its atmospheric effects.",
+      "text": "Six cinematic winter scenes and a timed shooting-star cue for the Christmas story: falling snow, warm lamplight, swaying branches, a star over Bethlehem, and a quiet room filled with golden light. Each background is a seamless, real-time animated scene with independent controls for its atmospheric effects. Branches and grass are isolated foreground layers; chimney smoke is generated as independent rising puffs. The photographic architecture remains stationary.",
       "backgrounds": [
         "christmas-stories-01-winter-courtyard",
         "christmas-stories-02-star-over-the-yard",
@@ -484,13 +484,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 865,
-          "sha256": "e8f08096a617384edbdfdb5a9bb1887d61b36089e6f3e316d60342a8451d410d"
+          "size": 964,
+          "sha256": "4ecacc65d34a89d43b48510b5164fd47d95d129bbde3843a9e8955c6b562361f"
         },
         {
           "name": "scene.frag",
-          "size": 4553,
-          "sha256": "79da2a7a25bbd3492a2509f78cc21bcc407597b7a3df67f261b585e1f11330dd"
+          "size": 7054,
+          "sha256": "b7dca4da31f76be425f84943d7b7a78b4b994edc704e368a606149986f5ff802"
         },
         {
           "name": "photo.webp",
@@ -501,6 +501,21 @@
           "name": "fx.png",
           "size": 62986,
           "sha256": "2280961974b2f80bd9e3abc7a0923328ae2e53cd820b32f956d835e7243ec724"
+        },
+        {
+          "name": "clean.png",
+          "size": 86621,
+          "sha256": "f15d2c9ed63e5e1bbb1c0bd9c7d6799fc5e808da97f882a39eb024611f097fc6"
+        },
+        {
+          "name": "branch0.png",
+          "size": 84533,
+          "sha256": "f8dc9a62cc059e6da9bdc4cbd460c2cac38b7f08934609dc2661722b3b7bfb7e"
+        },
+        {
+          "name": "branch1.png",
+          "size": 20060,
+          "sha256": "a34e3c5099e10f24c098c7afd86f54812a01dbfa9389abcf85f0b7c12ca5c953"
         },
         {
           "name": "preview.jpg",
@@ -519,13 +534,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 868,
-          "sha256": "a7de034d8c40fb0b59906b3cea29a5a589004bf3f37c7e998bb17b5299c083d0"
+          "size": 997,
+          "sha256": "40b072e021fc4a9f7ddf9ce2602de039184c839f89040dafb3982ff7756731d8"
         },
         {
           "name": "scene.frag",
-          "size": 4602,
-          "sha256": "dfb00cf9f967424d1056b8873d5b662810a95410aaa6cebd84bda372ebdd0e56"
+          "size": 7315,
+          "sha256": "1a3391f0a62745c2d2de1533a58a396b853311fcf4d3f0d924cbd300492f2745"
         },
         {
           "name": "photo.webp",
@@ -536,6 +551,26 @@
           "name": "fx.png",
           "size": 140076,
           "sha256": "4452d1d100515707ef1bdf5cba3c2ff1da9e56a0e24a038cec0b7f21b162e02e"
+        },
+        {
+          "name": "clean.png",
+          "size": 305348,
+          "sha256": "75d0a684dc7d33087160b17d1b675854dffcb16d64b7ad3c886b02133f6b3d3c"
+        },
+        {
+          "name": "branch0.png",
+          "size": 275507,
+          "sha256": "1dfe237428d9326d55c11f4d219c7b126a0456e5c12692700b040b7a40e7b5dd"
+        },
+        {
+          "name": "branch1.png",
+          "size": 32943,
+          "sha256": "99e61681ccea87ab37592397e2ed89d3a6135b88daa496d7a7a3db9af89efbff"
+        },
+        {
+          "name": "branch2.png",
+          "size": 256130,
+          "sha256": "ba2dc921bd4f8edb61d2e55497af37fa0ac0ea93f0665b94fa6d737f6fe54b8e"
         },
         {
           "name": "preview.jpg",
@@ -554,13 +589,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 850,
-          "sha256": "6639edd8fd39cf92b45290f1185e7b8706579ba920c99d869457a023390f641a"
+          "size": 979,
+          "sha256": "36132ac9a74e5aa310deb36d03e2ca31659387f2bc954281f655e8a5b2431b07"
         },
         {
           "name": "scene.frag",
-          "size": 5533,
-          "sha256": "074fa9567f22f0fe665717431070870d9286e53d2a3d66e5f9333cebdecc819d"
+          "size": 8246,
+          "sha256": "2b6964ebb1e7019dc1dd8f8b1325dcd08613a65a17db20400a365e3372022c3b"
         },
         {
           "name": "photo.webp",
@@ -571,6 +606,26 @@
           "name": "fx.png",
           "size": 140076,
           "sha256": "4452d1d100515707ef1bdf5cba3c2ff1da9e56a0e24a038cec0b7f21b162e02e"
+        },
+        {
+          "name": "clean.png",
+          "size": 305348,
+          "sha256": "75d0a684dc7d33087160b17d1b675854dffcb16d64b7ad3c886b02133f6b3d3c"
+        },
+        {
+          "name": "branch0.png",
+          "size": 275507,
+          "sha256": "1dfe237428d9326d55c11f4d219c7b126a0456e5c12692700b040b7a40e7b5dd"
+        },
+        {
+          "name": "branch1.png",
+          "size": 32943,
+          "sha256": "99e61681ccea87ab37592397e2ed89d3a6135b88daa496d7a7a3db9af89efbff"
+        },
+        {
+          "name": "branch2.png",
+          "size": 256130,
+          "sha256": "ba2dc921bd4f8edb61d2e55497af37fa0ac0ea93f0665b94fa6d737f6fe54b8e"
         },
         {
           "name": "preview.jpg",
@@ -589,13 +644,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 849,
-          "sha256": "81cf08defeeffd198e0997c6bb00346ea314aabdcb175f481fb10003edb47099"
+          "size": 857,
+          "sha256": "036e89201eba2cfc91e76d29b3abfa6666fccb97efc5c14ba6121b6c4397b78e"
         },
         {
           "name": "scene.frag",
-          "size": 3755,
-          "sha256": "501c3ab28cfcf828e0e9ce7a7552beeb094e98d8fbaec69571ec0ff5f0d8b1e4"
+          "size": 3656,
+          "sha256": "dc336fdc43f8a1fd91e6025bba03945449836d71cf8a61f230ee6cbfdf464dd0"
         },
         {
           "name": "photo.webp",
@@ -624,13 +679,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 837,
-          "sha256": "4dad5b050ed436e999195affe24ab37f972b2296681c3efef1997e5a5196087e"
+          "size": 845,
+          "sha256": "de649d3d7d008dc50fbe2050e196ad0eeb5365bc7e6e442edf7aaa4c1ad08675"
         },
         {
           "name": "scene.frag",
-          "size": 3754,
-          "sha256": "00d23308e1e79f3ac2a0a529820c7c52f84cd8e27397a582c067fe2c17e76145"
+          "size": 3655,
+          "sha256": "974fa1b2195ad03018cc3deeab4702cb790b9c36594a31e527bb154bb57f3963"
         },
         {
           "name": "photo.webp",
@@ -659,13 +714,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 849,
-          "sha256": "004103ff966a47c7de959e5514227837b38d219033b91a52804869163cf3e7ad"
+          "size": 1018,
+          "sha256": "a6b415ef77d0cd32c469d1f68374dbe1dde05ad5950769ada4b2e438df8c21c7"
         },
         {
           "name": "scene.frag",
-          "size": 4251,
-          "sha256": "2c69269f139c1a385de6a3027d6237dfb28889c2fbb8f3988eea9040b280d64b"
+          "size": 7394,
+          "sha256": "142fb5b888c16de1fd1d961435f6dee631f71f668ebdea87bcd7e8685115a3b7"
         },
         {
           "name": "photo.webp",
@@ -676,6 +731,31 @@
           "name": "fx.png",
           "size": 123347,
           "sha256": "d8c48a3ca2102f8544e89fbaa448dec78b51fd97da2da514af55c01dcf131920"
+        },
+        {
+          "name": "clean.png",
+          "size": 123660,
+          "sha256": "b1e65b12ab9ca7b5504320d629db9f7d352dc9f2e26fda75aa8cf0b5d262a162"
+        },
+        {
+          "name": "branch0.png",
+          "size": 262229,
+          "sha256": "f4b3144ba0c3966da8f110ef4a8e9c98690acbeaa479ad4dd31bf5251121d770"
+        },
+        {
+          "name": "branch1.png",
+          "size": 47332,
+          "sha256": "103b8742db8c0193bf11ca74facd0366705840dc51383099c2f2e38eba0b9079"
+        },
+        {
+          "name": "grassplate.png",
+          "size": 3765,
+          "sha256": "bfb7769c05a743dbebec8a29c04a5eab4ebfe8c62ca1b3942fdefe2701b078c7"
+        },
+        {
+          "name": "grass.png",
+          "size": 8587,
+          "sha256": "ac0d8740a4fac3db58cbe6733399926a3445e6e3608d1bf18c23f824a34867e0"
         },
         {
           "name": "preview.jpg",
@@ -694,13 +774,13 @@
       "files": [
         {
           "name": "scene.json",
-          "size": 853,
-          "sha256": "2331d44c3847d8dda4f6ca81f1c5621937d6991800769ed39ee79f80ba893559"
+          "size": 861,
+          "sha256": "d4f61721620176558902da520d5ff04499dbd3da669d99402f5fec28ffaf5cc0"
         },
         {
           "name": "scene.frag",
-          "size": 4288,
-          "sha256": "f06a1db35da010aa84f4a625901f01ffaf2092ff54aeec036523670968ab9d0c"
+          "size": 4189,
+          "sha256": "4f2c1711ba93bb25fa6eb3556a528b18f92b28bd98a74f844db4cd258483e424"
         },
         {
           "name": "photo.webp",
